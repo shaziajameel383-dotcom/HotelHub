@@ -18,7 +18,7 @@ const UserDashboard = () => {
     const fetchBookings = async () => {
       try {
         setLoading(true)
-        const data = await bookingService.getUserBookings(user.id)
+        const data = await bookingService.getMyBookings(user.id)
         setBookings(data)
       } catch (error) {
         console.error("Failed to fetch bookings:", error)
